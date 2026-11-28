@@ -2,7 +2,7 @@
   "id": "WorkshopPiHealth",
   "name": "System Health",
   "author": "jhonf441",
-  "version": "2.10.1",
+  "version": "2.10.2",
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/jhonf441/WorkshopPiHealth",
   "tags": [
@@ -20,9 +20,9 @@
     "permissions.json"
   ],
   "dwcFiles": [
-    "css/WorkshopPiHealth.89041384.css",
-    "css/WorkshopPiHealth.89041384.css.gz",
-    "js/WorkshopPiHealth.c1d506ec.js",
-    "js/WorkshopPiHealth.c1d506ec.js.gz"
+    "css/WorkshopPiHealth.bf95604f.css",
+    "css/WorkshopPiHealth.bf95604f.css.gz",
+    "js/WorkshopPiHealth.e1c54099.js",
+    "js/WorkshopPiHealth.e1c54099.js.gz"
   ]
 }

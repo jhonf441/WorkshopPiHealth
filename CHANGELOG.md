@@ -1,5 +1,9 @@
 # WorkshopPiHealth -- historial de versiones
 
+## 2.10.2 -- 2026-11-28
+
+- fix: buttons, chips and tabs no longer show a framed shadow around them (the invisible touch area was drawing Vuetify's raise shadow)
+
 ## 2.10.1 -- 2026-11-24
 
 - Previous design with the new style: the cards, their order, columns, summary, database table and log filters are as in 2.9.2; the five-card redesign of 2.10.0 is not carried over
